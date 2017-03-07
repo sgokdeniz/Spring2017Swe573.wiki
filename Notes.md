@@ -1,0 +1,9 @@
+## Notes
+
+### Miniconda 
+
+
+### Flask
+
+
+### Leaflet
