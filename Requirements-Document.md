@@ -16,8 +16,8 @@ The term project is basically visualizing data that harvested from Twitter API o
 * User shall be able to search for historic twit density information via given time interval on an interactive map
 * User shall be able to search for historic twit density information for the districts via given time interval on an interactive map
 * User shall be able to search for historic traffic accident information via given time interval on an interactive map
-* The system shall be able to store the last 24 hours' geotagged twit density for Istanbul 
-* The system shall be able to process the density of twits for dist
+* The system shall be able to store the last 24 hours' geotagged twit density for Istanbul's districts 
+* The system shall be able to process the density of twits for the districts
 * The system shall be able to harvest traffic accident twit from @radyotrafik 
 * The system shall be able to store traffic accident twit from @radyotrafik 
 * The system shall be able to extract information from @radyotrafik's twits to find geolocation
