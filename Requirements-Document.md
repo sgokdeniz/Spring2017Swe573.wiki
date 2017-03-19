@@ -11,9 +11,10 @@ The term project is basically visualizing data that harvested from Twitter API o
 
 ## Functional Requirements
 
-* User shall be able to see geotagged twit density on an interactive map
+* User shall be able to see geotagged twit density for Istanbul's districts on an interactive map
 * User shall be able to see traffic accident history on an interactive map
 * User shall be able to search for historic twit density information via given time interval on an interactive map
+* User shall be able to search for historic twit density information for the districts via given time interval on an interactive map
 * User shall be able to search for historic traffic accident information via given time interval on an interactive map
 * The system shall be able to store the last 24 hours' geotagged twit density for Istanbul 
 * The system shall be able to process the density of twits for dist
