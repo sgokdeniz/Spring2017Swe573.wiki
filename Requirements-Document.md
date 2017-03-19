@@ -9,7 +9,7 @@ The purpose of the term project is harvesting & processing data from Twitter API
 The term project is basically visualizing data that harvested from Twitter API on an interactive map.
  
 
-##Functional Requirements
+## Functional Requirements
 
 * User shall be able to see geotagged twit density on an interactive map
 * User shall be able to see traffic accident history on an interactive map
@@ -21,7 +21,7 @@ The term project is basically visualizing data that harvested from Twitter API o
 * The system shall be able to store traffic accident twit from @radyotrafik 
 * The system shall be able to extract information from @radyotrafik's twits to find geolocation
 
-##Non-Functional Requirements
+## Non-Functional Requirements
 
 
 
