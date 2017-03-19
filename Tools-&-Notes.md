@@ -4,7 +4,6 @@
 
 A useful [package manager](https://conda.io/miniconda.html) for Python 
   
-
 ### Flask
 
 A [micro web framework](http://flask.pocoo.org/) for Python Web Development supporting
@@ -17,4 +16,20 @@ A [micro web framework](http://flask.pocoo.org/) for Python Web Development supp
 ### Leaflet
 
 [JS library](http://leafletjs.com/) for interactive map applications
+
+### Tweepy
+
+[Twitter API wrapper](http://www.tweepy.org/) for Python
+
+### Osmapi
+
+[Openstreetmap Library](http://osmapi.metaodi.ch/) for Python
+
+### Draw.io Desktop
+
+Google Chrome based diagram tool
+
+
+
+
 
