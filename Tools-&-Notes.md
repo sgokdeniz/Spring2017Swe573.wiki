@@ -1,4 +1,4 @@
-
+# Tools
 ### Miniconda 
 
 A useful [package manager](https://conda.io/miniconda.html) for Python 
@@ -28,7 +28,10 @@ A [micro web framework](http://flask.pocoo.org/) for Python Web Development supp
 
 Google Chrome based diagram tool
 
+# Notes
 
-
+Choropleth Map
+http://gisgeography.com/choropleth-maps-data-classification/
+https://en.wikipedia.org/wiki/Choropleth_map
 
 
