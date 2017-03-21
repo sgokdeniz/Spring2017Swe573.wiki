@@ -26,6 +26,8 @@ The term project is basically visualizing data that harvested from Twitter API o
 
 ## Non-Functional Requirements
 
+* Application shall be on cloud environment
+* Application scalability shall be based on load balancer (Multiple instances)
 
 
 
