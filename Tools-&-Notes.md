@@ -30,7 +30,7 @@ Google Chrome based diagram tool
 
 # Notes
 
-Choropleth Map   
+Choropleth Map from Greek χῶρος ("area/region") + πλῆθος ("multitude") 
  
 http://gisgeography.com/choropleth-maps-data-classification/
 https://en.wikipedia.org/wiki/Choropleth_map
