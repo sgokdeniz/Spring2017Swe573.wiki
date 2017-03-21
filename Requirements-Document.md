@@ -21,8 +21,11 @@ The term project is basically visualizing data that harvested from Twitter API o
 * The system shall be able to harvest traffic accident twit from @radyotrafik 
 * The system shall be able to store traffic accident twit from @radyotrafik 
 * The system shall be able to extract information from @radyotrafik's twits to find geolocation
+* Admin shall be able to login the management panel 
+* Admin shall be able to save & change application settings
 
 ## Non-Functional Requirements
+
 
 
 
